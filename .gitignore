@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Hugging Face local model cache
+hf_cache/
+
+# Cached intermediate benchmark protections (keep results/*.csv and results/*.png trackable)
+results/protected/
+
+# Gradio temp files
+.gradio/
+
+# OS metadata
+.DS_Store
+Thumbs.db

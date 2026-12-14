@@ -1,0 +1,13 @@
+# PhotoGuard-EOT dependencies for Google Colab (NVIDIA T4)
+# Note: torch and torchvision are intentionally omitted because they come preinstalled on Colab.
+diffusers>=0.30
+transformers
+accelerate
+safetensors
+gradio>=4.0
+scikit-image
+pillow
+numpy
+matplotlib
+tqdm
+lpips
